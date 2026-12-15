@@ -1,0 +1,11 @@
+streamlit>=1.35.0
+biopython>=1.83
+numpy>=1.26.0
+pandas>=2.1.0
+torch>=2.1.0
+shap>=0.45.0
+plotly>=5.20.0
+scikit-learn>=1.4.0
+scipy>=1.11.0
+pytest>=8.0.0
+
